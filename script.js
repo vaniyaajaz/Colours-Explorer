@@ -81,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
             sessionStorage.setItem("music", "false")
             popup.style.display = "none"
         })
-    } else {
+    } else if (musical === "true"){
         let bgMusic = new Audio
         bgMusic.src = "music/bgMusic.mp3"
         bgMusic.id = "backgroundMusic"
