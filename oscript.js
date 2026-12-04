@@ -18,7 +18,7 @@ search = normalise(search)
 finder(search)
 
 let music = sessionStorage.getItem("music")
-if (music = "true") {
+if (music === "true") {
     let bgMusic = new Audio
     bgMusic.src = "music/bgMusic.mp3"
     bgMusic.id = "backgroundMusic"
