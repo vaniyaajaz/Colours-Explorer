@@ -72,7 +72,7 @@ givenValue = "#1a71ff"
 checkAndCall(givenValue)
 
 let music = sessionStorage.getItem("music")
-if (music = "true") {
+if (music === "true") {
     let bgMusic = new Audio
     bgMusic.src = "music/bgMusic.mp3"
     bgMusic.id = "backgroundMusic"
